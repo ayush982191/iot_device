@@ -1,0 +1,25 @@
+# Build outputs
+target/
+build/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# IDE / Editor
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.settings/
+.classpath
+.project
+
+# Local database data (Docker volumes)
+docker/postgres/
+
+# OS
+.DS_Store
+Thumbs.db
